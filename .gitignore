@@ -1,0 +1,5 @@
+# Planning docs and old backups stay on this Mac
+*.pdf
+index-backup-*.html
+index-no-hsa.html
+.DS_Store
